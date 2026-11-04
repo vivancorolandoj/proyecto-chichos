@@ -1,42 +1,77 @@
 /* ===== 1. Base ===== */
+
 *,
+
 *::before,
+
 *::after {
+
   box-sizing: border-box;
+
 }
+
 
 :root {
+
   --cafe: #5C3A00;
+
   /* marca: café */
+
   --amarillo: #FDB913;
+
   /* marca: pan de yema */
+
   --crema: #FFF8E7;
+
   /* fondo */
+
   --texto: #2B2118;
+
   /* texto principal */
+
 }
+
 
 body {
+
   margin: 0;
+
   font-family: Arial, Helvetica, sans-serif;
+
   font-size: 1rem;
+
   line-height: 1.5;
+
   color: var(--texto);
+
   background: var(--crema);
+
 }
+
 
 img {
+
   max-width: 100%;
+
   height: auto;
+
   display: block;
+
 }
 
+
 main,
+
 footer {
+
   max-width: 1100px;
+
   margin: 0 auto;
+
   padding: 1rem;
+
 }
+
 
 /* ===== 2. Tipografía ===== */
 h1,
@@ -54,60 +89,103 @@ h2 {
   font-size: 1.5rem;
 }
 
+
 .precio {
- display: inline-block;
-    background: var(--amarillo);
-    color: #161616;
-    font-weight: bold;
-    padding: 0.4rem 1rem;
-    border-radius: 8px;
-}
-
-/* ===== 3. Encabezado y menú ===== */
-header {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 0.5rem 1rem;
-  padding: 0.75rem 1rem;
-  background: linear-gradient(135deg,#E63916 0% , #FF8C00 50%,#F9D423 100% );
-  color: var(--crema);
-}
-
-header p {
-  margin: 0;
-  font-size: 1.25rem;
-}
-
-nav ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-nav a {
   display: inline-block;
-  padding: 0.5rem 0.75rem;
-  color: var(--crema);
-  text-decoration: none;
-  border: 2px solid var(--crema);
-  border-radius: 999px;
-}
-
-nav a:hover {
   background: var(--amarillo);
   color: #161616;
+  font-weight: bold;
+  padding: 0.4rem 1rem;
+  border-radius: 8px;
+
 }
 
-/* ===== 4. Catálogo ===== */
-.catalogo {
-  display: grid;
-  gap: 1rem;
+
+/* ===== 3. Encabezado y menú ===== */
+
+header {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 0.5rem 1rem;
+
+  padding: 0.75rem 1rem;
+
+  background: linear-gradient(135deg, #E63916 0%, #FF8C00 50%, #F9D423 100%);
+
+  color: var(--crema);
+
 }
+
+
+header p {
+
+  margin: 0;
+
+  font-size: 1.25rem;
+
+}
+
+
+nav ul {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 0.5rem;
+
+  list-style: none;
+
+  margin: 0;
+
+  padding: 0;
+
+}
+
+
+nav a {
+
+  display: inline-block;
+
+  padding: 0.5rem 0.75rem;
+
+  color: var(--crema);
+
+  text-decoration: none;
+
+  border: 2px solid var(--crema);
+
+  border-radius: 999px;
+
+}
+
+
+nav a:hover {
+
+  background: var(--amarillo);
+
+  color: #161616;
+
+}
+
+
+/* ===== 4. Catálogo ===== */
+
+.catalogo {
+
+  display: grid;
+
+  gap: 1rem;
+
+}
+
 
 .producto {
   background: #FFFFFF;
@@ -118,18 +196,22 @@ nav a:hover {
   left: 130px;
 }
 
+
 .producto img {
   border-radius: 8px;
   aspect-ratio: 4 / 3;
   object-fit: cover;
 }
 
+
 /* ===== 5. Responsividad (mobile first) ===== */
+
 @media (min-width: 600px) {
   .catalogo {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
 
 @media (min-width: 1000px) {
   .catalogo {
@@ -141,7 +223,9 @@ nav a:hover {
   }
 }
 
+
 /* ===== 6. Accesibilidad ===== */
+
 a:focus-visible,
 input:focus-visible,
 select:focus-visible,
@@ -151,11 +235,14 @@ button:focus-visible {
   outline-offset: 2px;
 }
 
+
 header a:focus-visible {
   outline-color: var(--amarillo);
 }
 
+
 /* Formulario */
+
 form {
   display: grid;
   gap: 0.75rem;
@@ -168,6 +255,7 @@ fieldset {
   border: 2px solid #E3DECF;
   border-radius: 8px;
 }
+
 
 label {
   font-weight: bold;
@@ -184,9 +272,11 @@ button {
   border-radius: 6px;
 }
 
+
 input[type="checkbox"] {
   width: auto;
 }
+
 
 button {
   min-height: 44px;
@@ -194,15 +284,21 @@ button {
   color: var(--crema);
   font-weight: bold;
   cursor: pointer;
+
 }
 
+
 /* Respeta a quien desactiva las animaciones */
+
 @media (prefers-reduced-motion: reduce) {
+
   * {
     transition: none !important;
     animation: none !important;
   }
+
 }
+
 
 .btn-link {
   display: block;
@@ -219,6 +315,7 @@ button {
   top: 300px;
 }
 
+
 .btn-list {
   display: flex;
   flex-direction: column;
@@ -228,10 +325,12 @@ button {
   list-style: none;
 }
 
+
 .btn-link:hover {
   background: var(--amarillo);
   color: #161616;
 }
+
 
 .titulo {
   text-align: center;
@@ -242,6 +341,7 @@ button {
   top: 200px;
 }
 
+
 .error {
   margin: 0;
   color: #A11A1A;
@@ -249,20 +349,24 @@ button {
   font-weight: bold;
 }
 
+
 .error:empty {
   display: none;
   /* sin mensaje, no ocupa espacio */
 }
+
 
 .error::before {
   content: "⚠ ";
   /* el aviso no depende solo del color */
 }
 
+
 [aria-invalid="true"] {
   border-color: #A11A1A;
   border-width: 3px;
 }
+
 
 #estado:not(:empty) {
   padding: 0.75rem 1rem;
@@ -272,42 +376,83 @@ button {
   font-weight: bold;
 }
 
+
 .logo {
-    width: 100px;
-    height: auto;
-    object-fit: contain;
-    border-radius: 50%;
-}
-.mapa {
-    display: flex;
-    justify-content: center;
-    text-decoration: none;
+  width: 100px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 50%;
 }
 
-.direccion{
-    text-align: center;
+.mapa {
+  display: flex;
+  justify-content: center;
+  text-decoration: none;
 }
+
+
+.direccion {
+  text-align: center;
+}
+
 
 .titulo-contenedor {
-    background: white;
-    border: 2px solid white;
-    border-radius: 8px;
-    padding: 0.75rem 1rem;
+  background: white;
+  border: 2px solid white;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
 }
 
-#titulo{
-    text-align: center;
-    font-size: 3rem;
-    font-weight: 900;
-    background: linear-gradient(135deg, #E63916, #FF8C00, #F9D423);
-    background-clip: text;
-    -webkit-background-clip: text;
-    color: transparent;
-    margin: 20px 0;
+
+#titulo {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 900;
+  background: linear-gradient(135deg, #E63916, #FF8C00, #F9D423);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  margin: 20px 0;
+
 }
-#ptitulo{
-    text-align: center;
-    font-size: 1.5rem;
-    color: var(--cafe);
-    margin-bottom: 20px;
+
+#ptitulo {
+
+  text-align: center;
+  font-size: 1.5rem;
+  color: var(--cafe);
+  margin-bottom: 20px;
+
 }
+
+
+.categoria {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  background: #FFFFFF;
+  border: 2px solid #E3DECF;
+  border-radius: 12px;
+  padding: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.categoria:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.carrito {
+  font-size: 3rem;
+  color: #FF6C00;
+}
+
+.listaprod {
+  text-decoration: none;
+  color: var(--cafe);
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
