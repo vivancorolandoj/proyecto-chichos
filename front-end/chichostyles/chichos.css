@@ -44,7 +44,7 @@ body {
 
   color: var(--texto);
 
-  background: var(--crema);
+  background: var(--white);
 
 }
 
@@ -397,8 +397,8 @@ button {
 
 
 .titulo-contenedor {
-  background: white;
-  border: 2px solid white;
+  background: #FFF8E7;
+  border: 2px solid #E3DECF;
   border-radius: 8px;
   padding: 0.75rem 1rem;
 }
@@ -432,7 +432,7 @@ button {
   align-items: center;
   justify-content: center;
   gap: 0.75rem;
-  background: #FFFFFF;
+  background: #FFF8E7;
   border: 2px solid #E3DECF;
   border-radius: 12px;
   padding: 1rem;
