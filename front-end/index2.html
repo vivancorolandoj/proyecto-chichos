@@ -1,11 +1,103 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Catálogo | Siempre Chichos</title>
+
+    <link rel="stylesheet" href="chichostyles/chichos.css">
+    <script src="chichosjavascript/chichos.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
+
 <body>
-    <h1>Hola Mundo</h1>
+
+<header>
+    <img class="logo" src="chichosimg/chichoslogo.jpeg" alt="Logo Siempre Chichos">
+
+    <nav>
+        <ul>
+            <li><a href="index1.html">Inicio</a></li>
+            <li><a href="index2.html">Productos</a></li>
+            <li><a href="index3.html">Pedidos</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="pagina-catalogo">
+
+    <section class="catalogo-intro">
+        <h1>Nuestro catálogo</h1>
+        <p>¡Encuentra tus productos favoritos al mejor precio!</p>
+        <a class="boton-canasta" href="index3.html">
+            <i class="fa-solid fa-basket-shopping"></i>
+            Mi canasta (<span id="contador-canasta">0</span>)
+        </a>
+    </section>
+
+    <section class="selector-categorias">
+        <h2>Explora nuestras categorías</h2>
+
+        <div class="categorias-enlaces">
+            <a href="#refrescos">Refrescos</a>
+            <a href="#snacks">Snacks</a>
+            <a href="#embutidos">Embutidos</a>
+            <a href="#lacteos">Lácteos</a>
+            <a href="#limpieza">Limpieza</a>
+            <a href="#alcoholicas">Bebidas alcohólicas</a>
+            <a href="#artesania">Artesanía</a>
+            <a href="#otros">Otros</a>
+        </div>
+    </section>
+
+    <!-- Los productos se generan desde JavaScript -->
+    <section class="seccion-productos" id="refrescos">
+        <h2>Refrescos</h2>
+        <div class="productos-grid" data-categoria="Refrescos"></div>
+    </section>
+
+    <section class="seccion-productos" id="snacks">
+        <h2>Snacks</h2>
+        <div class="productos-grid" data-categoria="Snacks"></div>
+    </section>
+
+    <section class="seccion-productos" id="embutidos">
+        <h2>Embutidos</h2>
+        <div class="productos-grid" data-categoria="Embutidos"></div>
+    </section>
+
+    <section class="seccion-productos" id="lacteos">
+        <h2>Lácteos</h2>
+        <div class="productos-grid" data-categoria="Lácteos"></div>
+    </section>
+
+    <section class="seccion-productos" id="limpieza">
+        <h2>Limpieza</h2>
+        <div class="productos-grid" data-categoria="Limpieza"></div>
+    </section>
+
+    <section class="seccion-productos" id="alcoholicas">
+        <h2>Bebidas alcohólicas</h2>
+        <div class="productos-grid" data-categoria="Bebidas alcohólicas"></div>
+    </section>
+
+    <section class="seccion-productos" id="artesania">
+        <h2>Artesanía</h2>
+        <div class="productos-grid" data-categoria="Artesanía"></div>
+    </section>
+
+    <section class="seccion-productos" id="otros">
+        <h2>Otros productos</h2>
+        <div class="productos-grid" data-categoria="Otros"></div>
+    </section>
+
+</main>
+
+<footer>
+    <p>Siempre Chichos: ¡siempre barato!</p>
+</footer>
+
 </body>
 </html>
