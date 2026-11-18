@@ -60,17 +60,23 @@ img {
 }
 
 
-main,
+
+/* ===== ANCHO GENERAL DE LA PÁGINA ===== */
+
+main {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 1rem;
+}
 
 footer {
-
-  max-width: 1100px;
-
-  margin: 0 auto;
-
-  padding: 1rem;
-
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
 }
+
 
 
 /* ===== 2. Tipografía ===== */
@@ -608,6 +614,7 @@ button {
 .pagina-catalogo,
 .pagina-pedidos {
     max-width: 1100px;
+    width: 100%;
     margin: 0 auto;
     padding: 25px 20px;
 }
@@ -851,4 +858,80 @@ button {
     width: 100%;
     height: 100%;
     object-fit: contain;
+}
+
+
+
+/* FOOTER */
+
+.footer-chichos {
+    width: 100%;
+    max-width: none;
+    background-color: var(--cafe);
+    color: var(--crema);
+    margin: 50px 0 0 0;
+    padding: 40px 8% 15px;
+    box-sizing: border-box;
+}
+
+.footer-contenido {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 35px;
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+.footer-columna h3 {
+    color: var(--amarillo);
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.footer-columna p {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.footer-columna a {
+    color: var(--crema);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-columna a:hover {
+    color: var(--amarillo);
+}
+
+.footer-columna p i {
+    margin-right: 8px;
+}
+
+.footer-redes {
+    display: flex;
+    gap: 20px;
+    font-size: 28px;
+}
+
+.footer-inferior {
+    border-top: 1px solid rgba(255, 248, 231, 0.3);
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 15px;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+    .footer-contenido {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .footer-redes {
+        justify-content: center;
+    }
 }
