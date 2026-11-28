@@ -89,6 +89,7 @@ function actualizarContador() {
 // 4. MOSTRAR PRODUCTOS EN INDEX 2
 // ===================================
 
+
 function mostrarCatalogo() {
     const secciones = document.querySelectorAll(".productos-grid");
 
@@ -100,33 +101,53 @@ function mostrarCatalogo() {
         );
 
         productosCategoria.forEach(producto => {
+
+            // Columna responsive de Bootstrap
+            const columna = document.createElement("div");
+            columna.className = "col-6 col-md-4 col-lg-3 d-flex";
+
+            // Tarjeta del producto
             const tarjeta = document.createElement("article");
-            tarjeta.classList.add("producto-tienda");
+            tarjeta.className = "producto-tienda card h-100 w-100";
 
             tarjeta.innerHTML = `
                 <div class="producto-imagen">
-    <img src="${producto.imagen}" alt="${producto.nombre}">
+                    <img
+                        src="${producto.imagen}"
+                        alt="${producto.nombre}"
+                        class="img-fluid"
+                    >
                 </div>
 
-                <h3>${producto.nombre}</h3>
+                <div class="card-body d-flex flex-column text-center">
 
-                <p class="precio-producto">
-                    S/ ${producto.precio.toFixed(2)}
-                </p>
+                    <h3 class="card-title fs-5">
+                        ${producto.nombre}
+                    </h3>
 
-                <button class="boton-agregar" type="button">
-                    <i class="fa-solid fa-plus"></i> Agregar
-                </button>
+                    <p class="precio-producto mt-auto fw-bold">
+                        S/ ${producto.precio.toFixed(2)}
+                    </p>
+
+                    <button class="boton-agregar btn btn-warning w-100"
+                            type="button">
+                        <i class="fa-solid fa-plus"></i> Agregar
+                    </button>
+
+                </div>
             `;
 
-            tarjeta.querySelector(".boton-agregar").addEventListener("click", () => {
-                agregarProducto(producto.id);
-            });
+            tarjeta.querySelector(".boton-agregar")
+                .addEventListener("click", () => {
+                    agregarProducto(producto.id);
+                });
 
-            seccion.appendChild(tarjeta);
+            columna.appendChild(tarjeta);
+            seccion.appendChild(columna);
         });
     });
 }
+
 
 function agregarProducto(id) {
     const productoExistente = canasta.find(p => p.id === id);
