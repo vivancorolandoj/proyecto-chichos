@@ -18,50 +18,11 @@ if (botonInicio) {
 }
 
 // ===================================
-// 2. CATÁLOGO DE PRODUCTOS
+// 2. PRODUCTOS DEL BACKEND
 // ===================================
 
-const productos = [
-    // REFRESCOS
-    { id: 1, nombre: "Coca-Cola  personal", categoria: "Refrescos", precio: 2.50, imagen: "chichosimg/chichoscatalogo/cocacola.jpg" },
-    { id: 2, nombre: "Inca Kola personal", categoria: "Refrescos", precio: 2.50, imagen: "chichosimg/chichoscatalogo/incakola.jpg" },
-    { id: 3, nombre: "Agua mineral", categoria: "Refrescos", precio: 1.50, imagen: "chichosimg/chichoscatalogo/aguamineral.jpg" },
-
-    // SNACKS
-    { id: 4, nombre: "Papas Lays", categoria: "Snacks", precio: 2.00, imagen: "chichosimg/chichoscatalogo/lays.jpg" },
-    { id: 5, nombre: "Doritos", categoria: "Snacks", precio: 2.50, imagen: "chichosimg/chichoscatalogo/doritos.jpg" },
-    { id: 6, nombre: "Galletas Oreo", categoria: "Snacks", precio: 2.00, imagen: "chichosimg/chichoscatalogo/oreo.jpg" },
-
-    // EMBUTIDOS
-    { id: 7, nombre: "Paquete Hot dog", categoria: "Embutidos", precio: 9.00, imagen: "chichosimg/chichoscatalogo/hotdog.jpg" },
-    { id: 8, nombre: "Paquete Jamón", categoria: "Embutidos", precio: 5.50, imagen: "chichosimg/chichoscatalogo/jamon.jpg" },
-    { id: 9, nombre: "Paquete chorizo", categoria: "Embutidos", precio: 14.50, imagen: "chichosimg/chichoscatalogo/chorizo.jpg" },
-
-    // LÁCTEOS
-    { id: 10, nombre: "Leche evaporada", categoria: "Lácteos", precio: 4.50, imagen: "chichosimg/chichoscatalogo/lechee.jpg" },
-    { id: 11, nombre: "Yogur", categoria: "Lácteos", precio: 3.50, imagen: "chichosimg/chichoscatalogo/yogur.jpg" },
-    { id: 12, nombre: "Queso", categoria: "Lácteos", precio: 6.00, imagen: "chichosimg/chichoscatalogo/queso.jpg" },
-
-    // LIMPIEZA
-    { id: 13, nombre: "Detergente", categoria: "Limpieza", precio: 5.00, imagen: "chichosimg/chichoscatalogo/detergente.jpg" },
-    { id: 14, nombre: "Jabón", categoria: "Limpieza", precio: 2.50, imagen: "chichosimg/chichoscatalogo/jabon.jpg" },
-    { id: 15, nombre: "Lavavajillas", categoria: "Limpieza", precio: 3.50, imagen: "chichosimg/chichoscatalogo/lavavajillas.jpg" },
-
-    // BEBIDAS ALCOHÓLICAS
-    { id: 16, nombre: "Cerveza personal", categoria: "Bebidas alcohólicas", precio: 5.00, imagen: "chichosimg/chichoscatalogo/cerveza.jpg" },
-    { id: 17, nombre: "Vino", categoria: "Bebidas alcohólicas", precio: 15.00, imagen: "chichosimg/chichoscatalogo/vino.jpg" },
-    { id: 18, nombre: "Cerveza grande", categoria: "Bebidas alcohólicas", precio: 8.00, imagen: "chichosimg/chichoscatalogo/cervezag.jpg" },
-
-    // ARTESANÍA
-    { id: 19, nombre: "Llavero artesanal", categoria: "Artesanía", precio: 5.00, imagen: "chichosimg/chichoscatalogo/llaveroa.jpg" },
-    { id: 20, nombre: "Pulsera artesanal", categoria: "Artesanía", precio: 8.00, imagen: "chichosimg/chichoscatalogo/pulseraa.jpg" },
-    { id: 21, nombre: "Adorno artesanal", categoria: "Artesanía", precio: 12.00, imagen: "chichosimg/chichoscatalogo/adornoa.jpg" },
-
-    // OTROS
-    { id: 22, nombre: "Pilas", categoria: "Otros", precio: 7.00, imagen: "chichosimg/chichoscatalogo/pilas.jpg" },
-    { id: 23, nombre: "Encendedor", categoria: "Otros", precio: 2.00, imagen: "chichosimg/chichoscatalogo/encendedor.jpg" },
-    { id: 24, nombre: "Papel higiénico", categoria: "Otros", precio: 12.00, imagen: "chichosimg/chichoscatalogo/papelh.jpg" }
-];
+// El catálogo ahora se obtiene desde Node.js
+let productos = [];
 
 // ===================================
 // 3. CANASTA CON LOCALSTORAGE
@@ -88,7 +49,6 @@ function actualizarContador() {
 // ===================================
 // 4. MOSTRAR PRODUCTOS EN INDEX 2
 // ===================================
-
 
 function mostrarCatalogo() {
     const secciones = document.querySelectorAll(".productos-grid");
@@ -147,7 +107,6 @@ function mostrarCatalogo() {
         });
     });
 }
-
 
 function agregarProducto(id) {
     const productoExistente = canasta.find(p => p.id === id);
@@ -263,7 +222,7 @@ const formulario = document.getElementById("formulario-pedido");
 
 if (formulario) {
 
-    formulario.addEventListener("submit", (evento) => {
+    formulario.addEventListener("submit", async (evento) => {
 
         evento.preventDefault();
 
@@ -271,6 +230,7 @@ if (formulario) {
         const nombre = document.getElementById("nombre").value.trim();
         const telefono = document.getElementById("telefono").value.trim();
         const direccion = document.getElementById("direccion").value.trim();
+        const referencia = document.getElementById("referencia")?.value.trim() || "";
         const pago = document.getElementById("metodo-pago").value;
 
         // Validar nombre
@@ -279,7 +239,7 @@ if (formulario) {
             return;
         }
 
-        // Validar celular peruano de 9 dígitos
+        // Validar celular peruano
         if (!/^\d{9}$/.test(telefono)) {
             alert("Error: El número de celular debe contener exactamente 9 dígitos.");
             return;
@@ -303,44 +263,93 @@ if (formulario) {
             return;
         }
 
-        // Si todo está correcto
+        // Preparar los datos del pedido
         const pedido = {
-            nombre: nombre,
-            telefono: telefono,
-            direccion: direccion,
-            referencia: document.getElementById("referencia").value.trim(),
-            pago: pago,
-            productos: canasta,
-            fecha: new Date().toISOString()
+            nombre,
+            telefono,
+            direccion,
+            referencia,
+            metodoPago: pago,
+            productos: canasta.map(producto => ({
+                id: producto.id,
+                cantidad: producto.cantidad
+            }))
         };
 
-        const pedidosGuardados =
-            JSON.parse(localStorage.getItem("pedidosChichos")) || [];
+        try {
 
-        pedidosGuardados.push(pedido);
+            // Enviar pedido al backend
+            const respuesta = await fetch("/api/pedidos", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(pedido)
+            });
 
-        localStorage.setItem(
-            "pedidosChichos",
-            JSON.stringify(pedidosGuardados)
-        );
+            const resultado = await respuesta.json();
 
-        canasta = [];
-        guardarCanasta();
-        actualizarContador();
-        mostrarCanasta();
+            if (!respuesta.ok) {
+                throw new Error(resultado.mensaje || "No se pudo registrar el pedido.");
+            }
 
-        alert("¡Pedido registrado correctamente!");
+            // Confirmar pedido
+            alert("¡Pedido registrado correctamente!");
 
-        formulario.reset();
+            // Vaciar canasta
+            canasta = [];
+            guardarCanasta();
+            mostrarCanasta();
+            actualizarContador();
+
+            // Limpiar formulario
+            formulario.reset();
+
+            console.log("Pedido registrado:", resultado.pedido);
+
+        } catch (error) {
+
+            console.error("Error al enviar pedido:", error);
+            alert(error.message || "No se pudo conectar con el servidor.");
+
+        }
 
     });
+
 }
 
 
 // ===================================
-// 7. INICIALIZAR SEGÚN LA PÁGINA
+// 7. CONECTAR CON LA API DE NODE.JS
 // ===================================
 
-mostrarCatalogo();
-mostrarCanasta();
-actualizarContador();
+async function cargarProductos() {
+
+    try {
+
+        const respuesta = await fetch("/api/productos");
+
+        if (!respuesta.ok) {
+            throw new Error("Error al obtener los productos");
+        }
+
+        productos = await respuesta.json();
+
+        console.log("Productos cargados desde el servidor:", productos);
+
+        // Inicializar después de recibir los productos
+        mostrarCatalogo();
+        mostrarCanasta();
+        actualizarContador();
+
+    } catch (error) {
+
+        console.error("Error al conectar con la API:", error);
+
+        alert("No se pudo cargar el catálogo. Comprueba que el servidor esté funcionando.");
+
+    }
+}
+
+// Ejecutar la carga del catálogo
+cargarProductos();

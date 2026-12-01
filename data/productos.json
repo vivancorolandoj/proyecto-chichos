@@ -1,0 +1,170 @@
+[
+    {
+        "id": 1,
+        "nombre": "Coca-Cola personal",
+        "categoria": "Refrescos",
+        "precio": 2.50,
+        "imagen": "chichosimg/chichoscatalogo/cocacola.jpg"
+    },
+    {
+        "id": 2,
+        "nombre": "Inca Kola personal",
+        "categoria": "Refrescos",
+        "precio": 2.50,
+        "imagen": "chichosimg/chichoscatalogo/incakola.jpg"
+    },
+    {
+        "id": 3,
+        "nombre": "Agua mineral",
+        "categoria": "Refrescos",
+        "precio": 1.50,
+        "imagen": "chichosimg/chichoscatalogo/aguamineral.jpg"
+    },
+    {
+        "id": 4,
+        "nombre": "Papas Lays",
+        "categoria": "Snacks",
+        "precio": 2.00,
+        "imagen": "chichosimg/chichoscatalogo/lays.jpg"
+    },
+    {
+        "id": 5,
+        "nombre": "Doritos",
+        "categoria": "Snacks",
+        "precio": 2.50,
+        "imagen": "chichosimg/chichoscatalogo/doritos.jpg"
+    },
+    {
+        "id": 6,
+        "nombre": "Galletas Oreo",
+        "categoria": "Snacks",
+        "precio": 2.00,
+        "imagen": "chichosimg/chichoscatalogo/oreo.jpg"
+    },
+    {
+        "id": 7,
+        "nombre": "Paquete Hot dog",
+        "categoria": "Embutidos",
+        "precio": 9.00,
+        "imagen": "chichosimg/chichoscatalogo/hotdog.jpg"
+    },
+    {
+        "id": 8,
+        "nombre": "Paquete Jamón",
+        "categoria": "Embutidos",
+        "precio": 5.50,
+        "imagen": "chichosimg/chichoscatalogo/jamon.jpg"
+    },
+    {
+        "id": 9,
+        "nombre": "Paquete chorizo",
+        "categoria": "Embutidos",
+        "precio": 14.50,
+        "imagen": "chichosimg/chichoscatalogo/chorizo.jpg"
+    },
+    {
+        "id": 10,
+        "nombre": "Leche evaporada",
+        "categoria": "Lácteos",
+        "precio": 4.50,
+        "imagen": "chichosimg/chichoscatalogo/lechee.jpg"
+    },
+    {
+        "id": 11,
+        "nombre": "Yogur",
+        "categoria": "Lácteos",
+        "precio": 3.50,
+        "imagen": "chichosimg/chichoscatalogo/yogur.jpg"
+    },
+    {
+        "id": 12,
+        "nombre": "Queso",
+        "categoria": "Lácteos",
+        "precio": 6.00,
+        "imagen": "chichosimg/chichoscatalogo/queso.jpg"
+    },
+    {
+        "id": 13,
+        "nombre": "Detergente",
+        "categoria": "Limpieza",
+        "precio": 5.00,
+        "imagen": "chichosimg/chichoscatalogo/detergente.jpg"
+    },
+    {
+        "id": 14,
+        "nombre": "Jabón",
+        "categoria": "Limpieza",
+        "precio": 2.50,
+        "imagen": "chichosimg/chichoscatalogo/jabon.jpg"
+    },
+    {
+        "id": 15,
+        "nombre": "Lavavajillas",
+        "categoria": "Limpieza",
+        "precio": 3.50,
+        "imagen": "chichosimg/chichoscatalogo/lavavajillas.jpg"
+    },
+    {
+        "id": 16,
+        "nombre": "Cerveza personal",
+        "categoria": "Bebidas alcohólicas",
+        "precio": 5.00,
+        "imagen": "chichosimg/chichoscatalogo/cerveza.jpg"
+    },
+    {
+        "id": 17,
+        "nombre": "Vino",
+        "categoria": "Bebidas alcohólicas",
+        "precio": 15.00,
+        "imagen": "chichosimg/chichoscatalogo/vino.jpg"
+    },
+    {
+        "id": 18,
+        "nombre": "Cerveza grande",
+        "categoria": "Bebidas alcohólicas",
+        "precio": 8.00,
+        "imagen": "chichosimg/chichoscatalogo/cervezag.jpg"
+    },
+    {
+        "id": 19,
+        "nombre": "Llavero artesanal",
+        "categoria": "Artesanía",
+        "precio": 5.00,
+        "imagen": "chichosimg/chichoscatalogo/llaveroa.jpg"
+    },
+    {
+        "id": 20,
+        "nombre": "Pulsera artesanal",
+        "categoria": "Artesanía",
+        "precio": 8.00,
+        "imagen": "chichosimg/chichoscatalogo/pulseraa.jpg"
+    },
+    {
+        "id": 21,
+        "nombre": "Adorno artesanal",
+        "categoria": "Artesanía",
+        "precio": 12.00,
+        "imagen": "chichosimg/chichoscatalogo/adornoa.jpg"
+    },
+    {
+        "id": 22,
+        "nombre": "Pilas",
+        "categoria": "Otros",
+        "precio": 7.00,
+        "imagen": "chichosimg/chichoscatalogo/pilas.jpg"
+    },
+    {
+        "id": 23,
+        "nombre": "Encendedor",
+        "categoria": "Otros",
+        "precio": 2.00,
+        "imagen": "chichosimg/chichoscatalogo/encendedor.jpg"
+    },
+    {
+        "id": 24,
+        "nombre": "Papel higiénico",
+        "categoria": "Otros",
+        "precio": 12.00,
+        "imagen": "chichosimg/chichoscatalogo/papelh.jpg"
+    }
+]

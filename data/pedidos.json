@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1796104437805,
+        "fecha": "2026-12-01T05:53:57.805Z",
+        "cliente": {
+            "nombre": "Juan Perez",
+            "telefono": "947369025",
+            "direccion": "Pueblo Paleta",
+            "referencia": "Hay un viejo loco que clama haber descubierto una criatura a la cual llama, Bokemon, Pokamon, no importa, lo notaras facilmente",
+            "metodoPago": "Yape"
+        },
+        "productos": [
+            {
+                "id": 1,
+                "nombre": "Coca-Cola personal",
+                "precio": 2.5,
+                "cantidad": 12,
+                "subtotal": 30
+            }
+        ],
+        "total": 30
+    }
+]
