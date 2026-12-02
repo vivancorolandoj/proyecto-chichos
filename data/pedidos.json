@@ -19,5 +19,47 @@
             }
         ],
         "total": 30
+    },
+    {
+        "id": 1796177148924,
+        "fecha": "2026-12-02T02:05:48.924Z",
+        "cliente": {
+            "nombre": "Hermenegildo Bravo",
+            "telefono": "912345235",
+            "direccion": "La Rinconada",
+            "referencia": "mucha nieve",
+            "metodoPago": "Efectivo"
+        },
+        "productos": [
+            {
+                "id": 2,
+                "nombre": "Inca Kola personal",
+                "precio": 2.5,
+                "cantidad": 26,
+                "subtotal": 65
+            }
+        ],
+        "total": 65
+    },
+    {
+        "id": 1796192966415,
+        "fecha": "2026-12-02T06:29:26.415Z",
+        "cliente": {
+            "nombre": "Carlitos Perez",
+            "telefono": "987654321",
+            "direccion": "Avenida Arequipa 241",
+            "referencia": "Al costado del Parque de las Aguas",
+            "metodoPago": "Yape"
+        },
+        "productos": [
+            {
+                "id": 2,
+                "nombre": "Inca Kola personal",
+                "precio": 2.5,
+                "cantidad": 67,
+                "subtotal": 167.5
+            }
+        ],
+        "total": 167.5
     }
 ]

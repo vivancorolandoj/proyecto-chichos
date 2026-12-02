@@ -27,77 +27,176 @@
     </nav>
 </header>
 
+
 <main class="pagina-pedidos">
 
-    <h1>Mi canasta</h1>
-    <p>Revisa tus productos antes de confirmar el pedido.</p>
+    <!-- ENCABEZADO DE PEDIDOS -->
+    <section class="pedidos-encabezado">
+        <div class="pedidos-encabezado-texto">
+            <span class="pedidos-etiqueta">
+                <i class="fa-solid fa-basket-shopping"></i>
+                TU COMPRA, MÁS FÁCIL
+            </span>
 
-    <section id="lista-canasta" class="lista-canasta">
-        <!-- JavaScript muestra aquí los productos -->
+            <h1>¡Prepara tu pedido!</h1>
+
+            <p>
+                Revisa tu canasta, completa tus datos y disfruta
+                de tus productos favoritos.
+            </p>
+        </div>
+
+        <div class="pedidos-encabezado-icono">
+            <i class="fa-solid fa-bag-shopping"></i>
+        </div>
     </section>
 
-    <section class="resumen-canasta">
-        <h2>Resumen de compra</h2>
-        <p>Total: <strong id="total-canasta">S/ 0.00</strong></p>
-    </section>
-
-    <section class="datos-cliente">
-        <h2>Datos del cliente</h2>
-
-        
-<form id="formulario-pedido">
-
-    <label for="nombre">Nombre completo</label>
-    <input
-        type="text"
-        id="nombre"
-        placeholder="Ejemplo: Juan Pérez"
-        required
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="pedidos-layout">
+        <!-- MASCOTA DEL MINIMARKET -->
+<aside class="pedidos-mascota">
+    <img
+        src="chichosimg/señala.png"
+        alt="Mascota de Siempre Chichos señalando el formulario de pedidos"
     >
+</aside>
+        <!-- COLUMNA IZQUIERDA: CANASTA -->
+        <section class="pedidos-canasta">
 
-    <label for="telefono">Número de celular</label>
-    <input
-        type="tel"
-        id="telefono"
-        placeholder="987654321"
-        maxlength="9"
-        required
-    >
+            <div class="pedidos-titulo-seccion">
+                <div>
+                    <span class="pedidos-paso">PASO 1</span>
+                    <h2>Mi canasta</h2>
+                    <p>Estos son los productos que elegiste.</p>
+                </div>
 
-    <label for="direccion">Dirección</label>
-    <input
-        type="text"
-        id="direccion"
-        placeholder="Ingresa tu dirección"
-        required
-    >
+                <i class="fa-solid fa-cart-shopping"></i>
+            </div>
 
-    <label for="referencia">Referencia</label>
-    <input
-        type="text"
-        id="referencia"
-        placeholder="Referencia (opcional)"
-    >
+            <section id="lista-canasta" class="lista-canasta">
+                <!-- JavaScript muestra aquí los productos -->
+            </section>
 
-    <label for="metodo-pago">Método de pago</label>
-    <select id="metodo-pago" required>
-        <option value="">Selecciona un método</option>
-        <option value="Efectivo">Efectivo</option>
-        <option value="Yape">Yape</option>
-        <option value="Plin">Plin</option>
-    </select>
+            <div class="pedidos-nota">
+                <i class="fa-solid fa-circle-info"></i>
+                Puedes modificar las cantidades o eliminar productos
+                antes de confirmar tu compra.
+            </div>
 
-    <button type="submit" class="boton-confirmar">
-        Confirmar pedido
-    </button>
+        </section>
 
-</form>
+        <!-- COLUMNA DERECHA: RESUMEN Y DATOS -->
+        <aside class="pedidos-panel">
 
+            <!-- RESUMEN -->
+            <section class="resumen-canasta">
 
-        <p id="mensaje-pedido" role="status"></p>
-    </section>
+                <div class="pedidos-titulo-seccion">
+                    <div>
+                        <span class="pedidos-paso">RESUMEN</span>
+                        <h2>Tu compra</h2>
+                    </div>
+
+                    <i class="fa-solid fa-receipt"></i>
+                </div>
+
+                <div class="resumen-total">
+                    <span>Total a pagar</span>
+                    <strong id="total-canasta">S/ 0.00</strong>
+                </div>
+
+                <p class="resumen-mensaje">
+                    <i class="fa-solid fa-heart"></i>
+                    ¡Gracias por elegir Siempre Chichos!
+                </p>
+
+            </section>
+
+            <!-- DATOS DEL CLIENTE -->
+            <section class="datos-cliente">
+
+                <div class="pedidos-titulo-seccion">
+                    <div>
+                        <span class="pedidos-paso">PASO 2</span>
+                        <h2>Datos del cliente</h2>
+                    </div>
+
+                    <i class="fa-solid fa-user"></i>
+                </div>
+
+                <p class="datos-descripcion">
+                    Completa la información para que podamos preparar tu pedido.
+                </p>
+
+                <form id="formulario-pedido">
+
+                    <div class="formulario-campo">
+                        <label for="nombre">Nombre completo</label>
+                        <input
+                            type="text"
+                            id="nombre"
+                            placeholder="Ejemplo: Juan Pérez"
+                            required
+                        >
+                    </div>
+
+                    <div class="formulario-campo">
+                        <label for="telefono">Número de celular</label>
+                        <input
+                            type="tel"
+                            id="telefono"
+                            placeholder="987654321"
+                            maxlength="9"
+                            required
+                        >
+                    </div>
+
+                    <div class="formulario-campo campo-completo">
+                        <label for="direccion">Dirección</label>
+                        <input
+                            type="text"
+                            id="direccion"
+                            placeholder="Ingresa tu dirección"
+                            required
+                        >
+                    </div>
+
+                    <div class="formulario-campo campo-completo">
+                        <label for="referencia">Referencia</label>
+                        <input
+                            type="text"
+                            id="referencia"
+                            placeholder="Referencia (opcional)"
+                        >
+                    </div>
+
+                    <div class="formulario-campo campo-completo">
+                        <label for="metodo-pago">Método de pago</label>
+                        <select id="metodo-pago" required>
+                            <option value="">Selecciona un método</option>
+                            <option value="Efectivo">Efectivo</option>
+                            <option value="Yape">Yape</option>
+                            <option value="Plin">Plin</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="boton-confirmar">
+                        <i class="fa-solid fa-check-circle"></i>
+                        Confirmar pedido
+                    </button>
+
+                </form>
+
+                <p id="mensaje-pedido" role="status"></p>
+
+            </section>
+
+        </aside>
+
+    </div>
 
 </main>
+
 
 <footer class="footer-chichos" id="contacto">
     <div class="footer-contenido">
