@@ -61,5 +61,33 @@
             }
         ],
         "total": 167.5
+    },
+    {
+        "id": 1796229367597,
+        "fecha": "2026-12-02T16:36:07.597Z",
+        "cliente": {
+            "nombre": "Christian Machuca un boton",
+            "telefono": "912345678",
+            "direccion": "Av Arequipeños separatistas",
+            "referencia": "mi casa padre",
+            "metodoPago": "Yape"
+        },
+        "productos": [
+            {
+                "id": 2,
+                "nombre": "Inca Kola personal",
+                "precio": 2.5,
+                "cantidad": 50,
+                "subtotal": 125
+            },
+            {
+                "id": 1,
+                "nombre": "Coca-Cola personal",
+                "precio": 2.5,
+                "cantidad": 67,
+                "subtotal": 167.5
+            }
+        ],
+        "total": 292.5
     }
 ]
